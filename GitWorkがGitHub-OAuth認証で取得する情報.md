@@ -2,6 +2,8 @@
 
 GitWorkは、ユーザーの利便性と安全性を考慮し、GitHubのOAuth認証を通じて以下の情報にアクセスします。この文書では、各権限が何を意味するか、どのような情報にアクセスできるか、そしてそれらに関連するリスクと安全性について説明します。
 
+<img width="988" alt="スクリーンショット 2024-10-13 13 21 19" src="https://github.com/user-attachments/assets/c12eb368-e0e1-4b16-8ffe-32ecde994488">
+
 ## 1. Read org and team membership, read org projects
 
 ### アクセスできる情報
